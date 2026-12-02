@@ -1,0 +1,11 @@
+# Nota: instalar primero PyTorch CPU ligero para embeddings en RAM:
+# .venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.38.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+sentence-transformers>=3.0.0
+rank-bm25>=0.2.2
+numpy>=1.26.0
+pandas>=2.2.0
+requests>=2.31.0
+pydantic>=2.7.0

@@ -1,0 +1,24 @@
+# Entorno virtual local
+.venv/
+venv/
+ENV/
+
+# Variables de entorno (permitir solo la plantilla)
+.env
+.env.*
+!.env.example
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Archivos temporales y del sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Caché local de Streamlit
+.streamlit/secrets.toml

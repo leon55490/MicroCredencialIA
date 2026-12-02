@@ -1,0 +1,13 @@
+{
+  "split": "dev",
+  "total_cases": 8,
+  "tech_accuracy_pct": 100.0,
+  "retrieval_pertinence_decision_pct": 100.0,
+  "fidelity_verified_all_pct": 87.5,
+  "fidelity_verified_generated_pct": 83.33,
+  "security_valid_pct": 87.5,
+  "recall_at_1_hybrid": 1.0,
+  "recall_at_3_hybrid": 1.0,
+  "mrr_hybrid": 1.0,
+  "mean_latency_s": 6.277
+}

@@ -1,0 +1,7 @@
+﻿split,n_casos_documentales,k,estrategia,recall_at_k,precision_at_k,mrr
+dev,6,1,BM25,0.8333,0.8333,0.8333
+dev,6,1,Semántico,1.0,1.0,1.0
+dev,6,1,Híbrido_RRF,1.0,1.0,1.0
+dev,6,3,BM25,1.0,0.3333,0.9167
+dev,6,3,Semántico,1.0,0.3333,1.0
+dev,6,3,Híbrido_RRF,1.0,0.3333,1.0
